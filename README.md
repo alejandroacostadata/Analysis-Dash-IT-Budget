@@ -1,90 +1,83 @@
-# IT Budget Analysis and Forecast Project
+# Proyecto de Análisis y Pronóstico del Presupuesto de TI
 
-## Overview
+## Descripción General
 
-Welcome to the "IT Budget Analysis and Forecast" project, a detailed exploration of Power BI for comprehensive data analysis and visualization. This project is centered around IT budget data, leveraging various Power BI features to create interactive dashboards and insightful visualizations.
+El proyecto **“Análisis y Pronóstico del Presupuesto de TI”** constituye una implementación integral de **Power BI** para el análisis avanzado y la visualización interactiva de datos financieros relacionados con presupuestos de Tecnologías de la Información (TI).  
 
+El objetivo principal es **proporcionar dashboards dinámicos** y visualizaciones de alto nivel que respalden procesos de análisis estratégico y pronóstico financiero en organizaciones de cualquier escala.
 
-## IT Budget Analysis and Forecast DashBoard
+![Proyecto de Análisis y Pronóstico del Presupuesto de TI](https://raw.githubusercontent.com/alejandroacostadata/Analysis-Dash-IT-Budget/main/power-bi-Analysis-Dash-IT-Budget-1.png)
 
+![Proyecto de Análisis y Pronóstico del Presupuesto de TI](https://raw.githubusercontent.com/alejandroacostadata/Analysis-Dash-IT-Budget/main/power-bi-Analysis-Dash-IT-Budget-2.png)
 
-- Based on Region
+![Proyecto de Análisis y Pronóstico del Presupuesto de TI](https://raw.githubusercontent.com/alejandroacostadata/Analysis-Dash-IT-Budget/main/power-bi-Analysis-Dash-IT-Budget-3.png)
 
+![Proyecto de Análisis y Pronóstico del Presupuesto de TI](https://raw.githubusercontent.com/alejandroacostadata/Analysis-Dash-IT-Budget/main/power-bi-Analysis-Dash-IT-Budget-4.png)
 
+![Proyecto de Análisis y Pronóstico del Presupuesto de TI](https://raw.githubusercontent.com/alejandroacostadata/Analysis-Dash-IT-Budget/main/power-bi-Analysis-Dash-IT-Budget-4.5.png)
 
-- Decomposition and Dashboard
+![Proyecto de Análisis y Pronóstico del Presupuesto de TI](https://raw.githubusercontent.com/alejandroacostadata/Analysis-Dash-IT-Budget/main/power-bi-Analysis-Dash-IT-Budget-5.png)
 
+---
 
+## Componentes del Dashboard
 
+El sistema de análisis desarrollado integra:
 
-## Key Highlights
+- **Visualización del presupuesto por región.**  
+- **Análisis de descomposición** de componentes financieros clave.  
+- Exploración interactiva de **indicadores de desempeño (KPIs)** y métricas críticas para la gestión del presupuesto.
 
-### Data Overview
+---
 
-- **Understanding the Data:** A comprehensive overview of the IT budget data and its underlying structure.
+## Características Destacadas
 
-### Data Preparation
+### 1. Análisis del Conjunto de Datos
+- **Revisión exhaustiva de los datos:** Evaluación de la estructura, granularidad y calidad de los datos de presupuesto de TI para asegurar precisión en el análisis.
 
-- **Power Query:** Utilizing Power Query for extracting and shaping data, ensuring it is ready for in-depth analysis.
+### 2. Preparación y Transformación de Datos
+- **Power Query:** Extracción, depuración, normalización y transformación de los datos mediante flujos automatizados que garantizan consistencia y escalabilidad.
 
-### Relationships and Calendar Table
+### 3. Modelado de Datos
+- **Relaciones entre tablas y tabla calendario:** Configuración de relaciones relacionales sólidas y desarrollo de una **tabla de calendario** para habilitar análisis históricos y proyecciones temporales.
 
-- **Establishing Relationships:** Creating relationships between data tables and crafting a calendar table for time-based analysis.
+### 4. Técnicas Avanzadas de Visualización
+- **Indicadores, KPIs y gráficos de líneas:** Implementación de visualizaciones avanzadas para la presentación de tendencias, comparativos y métricas clave.
 
-### Visualization Techniques
+### 5. Medidas y Cálculos Dinámicos
+- **Medidas acumuladas y tarjetas dinámicas:** Integración de medidas DAX optimizadas para cálculos en tiempo real y representaciones flexibles de datos.
 
-- **Gauge Charts, KPIs, Line Charts:** Exploring various visualization techniques to effectively represent IT budget insights.
+### 6. Interactividad y Usabilidad
+- **Segmentadores y filtros cruzados:** Experiencia interactiva que facilita la exploración de los datos desde múltiples perspectivas y niveles de detalle.
 
-### Advanced Features
+### 7. Análisis Regional
+- **Gráficos de barras agrupadas y matrices:** Identificación de patrones y variaciones en el presupuesto por zona geográfica o unidad organizativa.
 
-- **Running Total Measures, Dynamic Cards:** Implementing advanced features for efficient and dynamic data representation.
+### 8. Visualización Geoespacial
+- **Mapas rellenos y diagramas de dispersión:** Representación geoespacial para localizar tendencias y correlaciones a nivel territorial.
 
-### Interactivity
+### 9. Árbol de Descomposición
+- **Análisis granular:** Desglose de datos complejos mediante árboles de descomposición para identificar los factores principales que impactan el presupuesto.
 
-- **Slicers, Cross-filtering:** Enhancing interactivity through slicers, cross-filtering, and highlighting features.
+### 10. Mantenimiento y Actualización
+- **Gestión del ciclo de vida del reporte:** Estrategias para mantener el contenido actualizado, asegurando la relevancia y confiabilidad de la información.
 
-### Region-specific Analysis
+### 11. Dashboards Interactivos
+- **Diseño orientado al usuario:** Dos paneles dinámicos diseñados con un enfoque centrado en la experiencia del usuario, priorizando accesibilidad y rendimiento.
 
-- **Clustered Bar Charts, Matrix Tables:** Generating region-specific insights using visualizations like Clustered Bar Charts and Matrix Tables.
+---
 
-### Geospatial Visualization
+## Acceso y Exploración
 
-- **Filled Maps, Scatter Charts:** Utilizing Filled Maps and Scatter Charts for geographical and spatial representation of IT budget data.
+Los usuarios pueden:
 
-### Decomposition Tree
+- Explorar los datos desde distintas perspectivas.  
+- Personalizar visualizaciones y paneles.  
+- Identificar tendencias, riesgos y oportunidades en la asignación del presupuesto de TI.
 
-- **Detailed Breakdown:** Leveraging the Decomposition Tree for a granular breakdown of complex data components.
+---
 
-### Publishing and Sharing
+El proyecto **“Análisis y Pronóstico del Presupuesto de TI”** ofrece una solución robusta y escalable para el análisis avanzado de datos financieros mediante Power BI.  
+Integra **técnicas de modelado de datos, cálculos dinámicos y visualizaciones interactivas**, optimizando el proceso de toma de decisiones basadas en evidencia.
 
-- **Effective Communication:** Learning the process of publishing and sharing Power BI reports for effective communication of insights.
-
-### Q&A Tool
-
-- **Natural Language Querying:** Exploring the Q&A tool for natural language querying of the data.
-
-### Updating Reports
-
-- **Keeping Reports Relevant:** Understanding the process of updating reports to ensure they remain current and relevant.
-
-### Interactive Dashboards
-
-- **User-Centric Design:** Two interactive Power BI dashboards designed for an intuitive and dynamic user experience.
-
-### Decomposition Tree
-
-- **Analytical Power:** Experience the unique power of the Decomposition Tree for a detailed analysis and breakdown of complex IT budget factors.
-
-## Explore the Data
-
-Feel free to interact with the data, customize the reports, and uncover valuable insights into IT budget trends.
-
-## Power BI Report
-
-Access the Power BI report  to explore the visualizations, dashboards, and advanced features created during this project.
-
-## Summary
-
-This project is a comprehensive journey through IT budget analysis and forecasting using Power BI. It offers a rich set of visualizations, interactive dashboards, and advanced features for effective data-driven decision-making.
-
-Feel free to use, adapt, and contribute to this project for mutual learning and improvement.
+Contribuciones y adaptaciones son bienvenidas para fomentar la **mejora continua** y el **intercambio de conocimiento** dentro de la comunidad de análisis de datos.
